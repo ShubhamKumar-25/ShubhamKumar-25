@@ -207,8 +207,9 @@ flowchart LR
 <p align="center">
   <sub>Current streak, longest streak and total contributions</sub>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=ShubhamKumar-25&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=ShubhamKumar-25&theme=tokyonight&hide_border=true&v=1" alt="GitHub contribution streak"/>
 </p>
+
 
 ### 📅 Contribution Activity Graph
 
