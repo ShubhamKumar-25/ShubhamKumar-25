@@ -110,7 +110,6 @@ const shubham = {
 </p>
 
 ### 🔄 How a RAG Pipeline Works
-
 ```mermaid
 flowchart LR
     A[📄 Documents] --> B[✂️ Chunking]
