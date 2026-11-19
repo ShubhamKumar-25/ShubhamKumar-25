@@ -41,7 +41,6 @@ const shubham = {
   goal: "Build useful, scalable, real-world applications 🚀",
 };
 ```
-
 - 🎓 B.Tech Information Technology student, graduating in **2027**
 - 💻 Focused on **Full Stack Web Development** and **Backend Engineering**
 - 🤖 Learned **Generative AI** — LLMs, RAG, Embeddings, Fine-tuning & more
