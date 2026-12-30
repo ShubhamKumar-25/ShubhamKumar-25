@@ -1,51 +1,61 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shubham%20Kumar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Generative%20AI%20Engineer&descSize=20&descAlignY=58" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shubham%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=40" width="100%" alt="Shubham Kumar"/>
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Shubham+Kumar;Full+Stack+Developer+%F0%9F%92%BB;Generative+AI+Enthusiast+%F0%9F%A4%96;Building+LLM+%26+RAG+powered+apps+%F0%9F%9A%80;B.Tech+IT+Student+%7C+Class+of+2027+%F0%9F%8E%93" alt="Typing animation"/>
-  </a>
-</p>
+<h3 align="center">Full Stack Developer | Generative AI Enthusiast | Linux System Administrator (Learning)</h3>
 
 <p align="center">
-  I build web applications using <b>React.js, Node.js, Express.js, MySQL</b> and <b>Generative AI APIs</b>.
-  <br/>
-  Passionate about solving problems and building practical, real-world projects.
+  I build web applications using <b>React.js, Node.js, Express.js, MySQL</b> and <b>Generative AI APIs</b>,<br/>
+  and I am actively learning and practising <b>Linux System Administration</b>.
 </p>
 
 <p align="center">
   <a href="https://github.com/ShubhamKumar-25">
-    <img src="https://komarev.com/ghpvc/?username=ShubhamKumar-25&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+    <img src="https://komarev.com/ghpvc/?username=ShubhamKumar-25&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views"/>
   </a>
   <a href="https://github.com/ShubhamKumar-25?tab=followers">
-    <img src="https://img.shields.io/github/followers/ShubhamKumar-25?style=for-the-badge&logo=github&color=8A2BE2" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/ShubhamKumar-25?style=flat-square&logo=github&color=8A2BE2" alt="Followers"/>
   </a>
   <a href="https://github.com/ShubhamKumar-25?tab=repositories">
-    <img src="https://img.shields.io/github/stars/ShubhamKumar-25?style=for-the-badge&logo=github&color=F5A623" alt="Stars"/>
+    <img src="https://img.shields.io/github/stars/ShubhamKumar-25?style=flat-square&logo=github&color=F5A623" alt="Stars"/>
   </a>
+</p>
+
+<p align="center">
+  <a href="#%E2%80%8D-about-me">About</a> •
+  <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> •
+  <a href="#-linux-system-administration">Linux</a> •
+  <a href="#-generative-ai-skills">Generative AI</a> •
+  <a href="#-featured-projects">Projects</a> •
+  <a href="#-github-statistics">Statistics</a> •
+  <a href="#-connect-with-me">Connect</a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
+I am a B.Tech Information Technology student who enjoys solving problems and building practical, real-world projects. My interests are **Full Stack Development**, **Generative AI** and **Linux Administration**.
+
 ```js
 const shubham = {
   role: "Full Stack Developer & GenAI Enthusiast",
   education: "B.Tech Information Technology (2027)",
-  focus: ["Full Stack Web Development", "Backend Engineering", "Generative AI"],
+  focus: ["Full Stack Web Development", "Backend Engineering", "Generative AI", "Linux Administration"],
   currentlyBuilding: "LLM-powered web applications",
-  practicing: "Data Structures & Algorithms",
+  currentlyLearning: "Linux System Administration and Networking",
+  practicing: ["Data Structures & Algorithms", "Linux commands"],
   goal: "Build useful, scalable, real-world applications 🚀",
 };
 ```
+
 - 🎓 B.Tech Information Technology student, graduating in **2027**
 - 💻 Focused on **Full Stack Web Development** and **Backend Engineering**
-- 🤖 Learned **Generative AI** — LLMs, RAG, Embeddings, Fine-tuning & more
+- 🤖 Learned **Generative AI**: LLMs, RAG, Embeddings, Fine-tuning and more
+- 🐧 Learning and practising **Linux System Administration** on **Ubuntu**, along with networking fundamentals
 - 🗄️ Working with **REST APIs, authentication** and **relational databases**
-- 🧩 Practicing **Data Structures and Algorithms**
+- 🧩 Practising **Data Structures and Algorithms**
 - 🌱 Always learning, building and improving one project at a time
 
 ---
@@ -53,24 +63,162 @@ const shubham = {
 ## 🛠️ Tech Stack
 
 ### 👨‍💻 Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,java,cpp,html,css&perline=10" alt="Programming languages"/>
+  <img src="https://skillicons.dev/icons?i=js,python,java,cpp,html,css&perline=10" alt="JavaScript, Python, Java, C++, HTML, CSS"/>
 </p>
 
 ### 🎨 Frontend
+
 <p>
-  <img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&perline=10" alt="Frontend technologies"/>
+  <img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&perline=10" alt="React, Bootstrap, Tailwind CSS"/>
 </p>
 
-### ⚙️ Backend & Database
+### ⚙️ Backend and Database
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb&perline=10" alt="Backend and database technologies"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb&perline=10" alt="Node.js, Express.js, MySQL, MongoDB"/>
 </p>
 
-### 🧰 Tools & Platforms
+### 🐧 Linux and Networking (Learning)
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&perline=10" alt="Developer tools"/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash&perline=10" alt="Linux, Ubuntu, Bash"/>
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/Shell%20Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell Scripting"/>
+  <img src="https://img.shields.io/badge/SSH-333333?style=flat-square" alt="SSH"/>
+  <img src="https://img.shields.io/badge/Networking%20Fundamentals-0A7EA4?style=flat-square" alt="Networking Fundamentals"/>
+</p>
+
+### 🧰 Tools and Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&perline=10" alt="Git, GitHub, Postman, VS Code, Vercel"/>
+</p>
+
+---
+
+## 🐧 Linux System Administration
+
+> I am actively learning and practising these topics. This section is my learning roadmap and practice reference.
+
+### 📘 Linux Fundamentals
+
+| Topic | What it covers |
+|:--|:--|
+| **Linux Architecture** | How hardware, kernel, shell and applications work together |
+| **Kernel and Shell** | The kernel manages resources; the shell interprets commands |
+| **Linux File System** | Directory hierarchy such as `/`, `/home`, `/etc` and `/var` |
+| **Linux Distributions** | Operating systems built around the Linux kernel |
+| **Ubuntu** | A Debian-based distribution that uses APT |
+
+```mermaid
+flowchart LR
+    U["👤 User"] --> A["🖥️ Applications and Shell"]
+    A --> K["⚙️ Kernel"]
+    K --> H["🔩 Hardware"]
+```
+
+### 🔧 Linux Administration
+
+| Area | Tools and concepts |
+|:--|:--|
+| **User and Group Management** | Users, groups, `useradd`, `usermod`, `groupadd` |
+| **File Permissions** | Read, write, execute, `chmod`, `chown` |
+| **Process Management** | Viewing and controlling processes with `ps`, `top`, `kill` |
+| **Service Management** | `systemd` and `systemctl` |
+| **Package Management** | Installing, updating and removing software with `apt` |
+| **Disk and Storage Management** | Disk usage, partitions and mounting |
+| **System Monitoring** | CPU, memory and disk usage |
+| **Log Management** | `journalctl` and `/var/log` |
+
+### 🌐 Networking Fundamentals
+
+| Area | Topics |
+|:--|:--|
+| **Basics** | Computer Networking, LAN, WAN, MAN, Client-Server Architecture |
+| **Models** | OSI Model, TCP/IP Model |
+| **Addressing** | MAC Address, Public and Private IP, IPv4 and IPv6 |
+| **Protocols and Services** | TCP vs UDP, DNS, DHCP, SSH |
+| **Security** | Basic Firewall Concepts |
+
+### ⌨️ Linux Commands Practised
+
+<details>
+<summary><b>📂 Files and Directories</b></summary>
+<br/>
+
+| Command | Purpose |
+|:--|:--|
+| `pwd` | Print the current working directory |
+| `ls` | List directory contents |
+| `cd` | Change directory |
+| `mkdir` | Create a directory |
+| `touch` | Create an empty file or update its timestamp |
+| `cp` | Copy files and directories |
+| `mv` | Move or rename files and directories |
+| `rm` | Remove files and directories |
+
+</details>
+
+<details>
+<summary><b>🔍 Searching and Viewing</b></summary>
+<br/>
+
+| Command | Purpose |
+|:--|:--|
+| `find` | Search for files and directories |
+| `grep` | Search for text patterns |
+| `cat` | Display or join file contents |
+| `less` | Read a file one screen at a time |
+| `head` | Show the first lines of a file |
+| `tail` | Show the last lines of a file |
+
+</details>
+
+<details>
+<summary><b>🔐 Users and Permissions</b></summary>
+<br/>
+
+| Command | Purpose |
+|:--|:--|
+| `chmod` | Change file permissions |
+| `chown` | Change file owner and group |
+| `whoami` | Show the current username |
+| `id` | Show user and group IDs |
+
+</details>
+
+<details>
+<summary><b>📊 System, Processes, Services and Logs</b></summary>
+<br/>
+
+| Command | Purpose |
+|:--|:--|
+| `df` | Show file system disk space usage |
+| `du` | Estimate file and directory sizes |
+| `free` | Show memory usage |
+| `ps` | Show a snapshot of running processes |
+| `top` | Monitor processes in real time |
+| `systemctl` | Manage systemd services |
+| `journalctl` | Read systemd journal logs |
+
+</details>
+
+<details>
+<summary><b>🌐 Networking</b></summary>
+<br/>
+
+| Command | Purpose |
+|:--|:--|
+| `ip` | View and configure network interfaces and routes |
+| `ping` | Test whether a host is reachable |
+| `curl` | Transfer data to or from a URL |
+| `ss` | Inspect network sockets and listening ports |
+
+</details>
 
 ---
 
@@ -80,48 +228,49 @@ const shubham = {
 
 ### 🔬 Core Concepts
 
-<p>
-  <img src="https://img.shields.io/badge/🧠%20LLM-Large%20Language%20Models-8A2BE2?style=for-the-badge" alt="LLM"/>
-  <img src="https://img.shields.io/badge/⚡%20Transformers-Attention%20Is%20All%20You%20Need-FF6F00?style=for-the-badge" alt="Transformers"/>
-  <img src="https://img.shields.io/badge/🔤%20Tokenizer-BPE%20%7C%20WordPiece-009688?style=for-the-badge" alt="Tokenizer"/>
-  <img src="https://img.shields.io/badge/🧬%20Embeddings-Vector%20Representations-E91E63?style=for-the-badge" alt="Embeddings"/>
-  <img src="https://img.shields.io/badge/🎯%20Fine--Tuning-LoRA%20%7C%20QLoRA%20%7C%20PEFT-3F51B5?style=for-the-badge" alt="Fine-tuning"/>
-  <img src="https://img.shields.io/badge/📚%20RAG-Retrieval%20Augmented%20Generation-00BCD4?style=for-the-badge" alt="RAG"/>
-</p>
+| Concept | Focus |
+|:--|:--|
+| 🧠 **LLM** | Large Language Models |
+| ⚡ **Transformers** | Attention Is All You Need |
+| 🔤 **Tokenizer** | BPE, WordPiece |
+| 🧬 **Embeddings** | Vector Representations |
+| 🎯 **Fine-Tuning** | LoRA, QLoRA, PEFT |
+| 📚 **RAG** | Retrieval Augmented Generation |
 
 ### 🧪 Applied GenAI
 
-<p>
-  <img src="https://img.shields.io/badge/✍️%20Prompt%20Engineering-Zero%20%7C%20Few%20Shot%20%7C%20CoT-9C27B0?style=for-the-badge" alt="Prompt Engineering"/>
-  <img src="https://img.shields.io/badge/🗃️%20Vector%20Databases-Similarity%20Search-4CAF50?style=for-the-badge" alt="Vector DB"/>
-  <img src="https://img.shields.io/badge/🤖%20AI%20Agents-Tool%20Calling-FF5722?style=for-the-badge" alt="AI Agents"/>
-  <img src="https://img.shields.io/badge/🔗%20LangChain-LLM%20Orchestration-1C3C3C?style=for-the-badge" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/🌐%20Context%20Window-Chunking%20Strategies-607D8B?style=for-the-badge" alt="Context Window"/>
-  <img src="https://img.shields.io/badge/🛡️%20Hallucination-Grounding%20Techniques-795548?style=for-the-badge" alt="Hallucination"/>
-</p>
+| Skill | Focus |
+|:--|:--|
+| ✍️ **Prompt Engineering** | Zero Shot, Few Shot, CoT |
+| 🗃️ **Vector Databases** | Similarity Search |
+| 🤖 **AI Agents** | Tool Calling |
+| 🔗 **LangChain** | LLM Orchestration |
+| 🌐 **Context Window** | Chunking Strategies |
+| 🛡️ **Hallucination** | Grounding Techniques |
 
-### 🧩 AI Tools & APIs
+### 🧩 AI Tools and APIs
 
 <p>
-  <img src="https://img.shields.io/badge/Groq-API-F55036?style=for-the-badge" alt="Groq"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Groq-API-F55036?style=flat-square" alt="Groq API"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 </p>
 
 ### 🔄 How a RAG Pipeline Works
+
 ```mermaid
 flowchart LR
-    A[📄 Documents] --> B[✂️ Chunking]
-    B --> C[🔤 Tokenizer]
-    C --> D[🧬 Embeddings]
-    D --> E[(🗃️ Vector DB)]
-    F[❓ User Query] --> G[🧬 Query Embedding]
-    G --> H{🔍 Similarity Search}
+    A["📄 Documents"] --> B["✂️ Chunking"]
+    B --> C["🔤 Tokenizer"]
+    C --> D["🧬 Embeddings"]
+    D --> E[("🗃️ Vector DB")]
+    F["❓ User Query"] --> G["🧬 Query Embedding"]
+    G --> H{"🔍 Similarity Search"}
     E --> H
-    H --> I[📚 Relevant Context]
-    I --> J[🧠 LLM]
+    H --> I["📚 Relevant Context"]
+    I --> J["🧠 LLM"]
     F --> J
-    J --> K[✅ Grounded Answer]
+    J --> K["✅ Grounded Answer"]
 ```
 
 ---
@@ -134,19 +283,19 @@ flowchart LR
       <h3>💰 AI Expense Tracker</h3>
       An expense-tracking application with AI-powered features and a relational database.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TiDB%20Cloud-FF6B00?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Groq%20API-F55036?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
+      <img src="https://img.shields.io/badge/TiDB%20Cloud-FF6B00?style=flat-square" alt="TiDB Cloud"/>
+      <img src="https://img.shields.io/badge/Groq%20API-F55036?style=flat-square" alt="Groq API"/>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 AI Chatbot</h3>
       A chatbot project built with backend APIs, authentication, and database integration.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Groq%20API-F55036?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Groq%20API-F55036?style=flat-square" alt="Groq API"/>
     </td>
   </tr>
   <tr>
@@ -154,25 +303,26 @@ flowchart LR
       <h3>📄 AI Resume Analyzer</h3>
       An AI-powered application designed to analyze resumes and provide useful feedback.
       <br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Groq%20API-F55036?style=flat-square"/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+      <img src="https://img.shields.io/badge/Groq%20API-F55036?style=flat-square" alt="Groq API"/>
     </td>
     <td width="50%" valign="top">
       <h3>👥 Student Management System</h3>
       A backend project for managing student-related information through application APIs.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
     </td>
   </tr>
 </table>
+
 <p align="center">
   <a href="https://github.com/ShubhamKumar-25?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"/>
   </a>
 </p>
 
@@ -180,46 +330,31 @@ flowchart LR
 
 ## 📊 GitHub Statistics
 
-> Live stats auto-generated from my GitHub activity.
+> Live stats generated from my GitHub activity.
 
-### 🏆 Overall Stats & Most Used Languages
+### 🏆 Overall Stats and Languages
 
-<table align="center">
-  <tr>
-    <td align="center"><b>📈 GitHub Stats</b><br/><sub>Total stars, commits, PRs, issues & contributions</sub></td>
-    <td align="center"><b>💻 Most Used Languages</b><br/><sub>Languages I use most across my public repositories</sub></td>
-  </tr>
-  <tr>
-    <td>
-      <img height="180" src="https://github-readme-stats.vercel.app/api?username=ShubhamKumar-25&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-    </td>
-    <td>
-      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamKumar-25&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used languages"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShubhamKumar-25&theme=tokyonight" alt="GitHub statistics"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShubhamKumar-25&theme=tokyonight" alt="Languages across repositories"/>
+</p>
 
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <sub>Current streak, longest streak and total contributions</sub>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=ShubhamKumar-25&theme=tokyonight&hide_border=true&v=1" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=ShubhamKumar-25&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </p>
 
-
-### 📅 Contribution Activity Graph
+### 📅 Contribution Activity
 
 <p align="center">
-  <sub>My daily contribution activity over the last 31 days</sub>
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShubhamKumar-25&bg_color=0D1117&color=00D4FF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true" alt="Activity graph"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShubhamKumar-25&theme=tokyonight" alt="Contribution activity graph"/>
 </p>
 
 ### 🏅 Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShubhamKumar-25&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=ShubhamKumar-25&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies"/>
 </p>
 
 ---
@@ -229,7 +364,8 @@ flowchart LR
 | 🔭 Working On | 🌱 Learning | 🎯 Goal |
 |:--|:--|:--|
 | Full Stack + GenAI projects | Advanced RAG, AI Agents, Fine-tuning | Internship / Software Developer role |
-| LLM-powered web apps | System Design & DSA | Build scalable real-world products |
+| LLM-powered web apps | System Design and DSA | Build scalable real-world products |
+| Linux command-line practice | Linux Administration and Networking | Grow as an aspiring Linux System Administrator |
 
 ---
 
@@ -253,5 +389,5 @@ flowchart LR
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
 </p>
